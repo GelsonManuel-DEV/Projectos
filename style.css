@@ -57,7 +57,7 @@ nav ul li a{
     transition: var(--transicao);
     padding: var(--preencimento-do-btn);
     border-radius: var(--borda-de-btn);
-    font-size: 21px;
+    font-size: 1.3rem;
 }
 nav ul li a:hover{
     background: var(--cor-de-hover);
@@ -165,6 +165,7 @@ header img{
     flex-direction: column;
     gap: var(--preenchimento);
 }
+
 .card-content h3{
     color: var(--cor-do-cafe);
     font-size: 1.5rem;
@@ -187,6 +188,9 @@ header img{
     border: none;
     cursor: pointer;
     transition: var(--transicao);
+}
+.card-content P{
+    font-size: 1.1rem;
 }
 .price button:hover{
     opacity: 0.5;
@@ -277,7 +281,7 @@ header img{
     font-size: 2rem;
 }
 .service-content p{
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     margin-bottom: 0.85rem;
 }
 .service-content button{
@@ -298,151 +302,6 @@ header img{
 .service-content button:hover{
     opacity: 0.6;
 }
-.localizacao{
-    display: flex;
-    border-radius: var(--borda-de-btn);
-    padding: var(--preenchimento);
-    background: #1C1C1C;
-    position:relative;
-    margin-top: 174px;
-    width: 80%;
-    flex-wrap: wrap;
-    justify-self: center;
-}
-.local-img{
-    width:50%;
-}
-.local-img img{
-    width: 100%;
-    min-width: 240px;
-    border-radius: var(--borda-de-btn);
-}
-.local-content{
-    width: 50%;
-    padding: var(--preencimento-do-btn);
-    border: 1px solid #fff;
-}
-.local-content h1{
-    margin-top: 12px;
-    margin-bottom: 10px;
-    text-align: center;
-    color: var(--cor-de-fundo);
-}
-.contactos{
-    display: flex;
-    flex-direction: column;
-    width: 70%;
-    justify-self: center;
-    background: #fff;
-    margin-top: 325px;
-    position: relative;
-    height: 400px;
-    border-radius: 16px;
-    box-shadow: 0 0 15px var(--cor-do-cafe);
-}
-.contactos-container h1{
-    color:var(--cor-do-cafe);
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 3rem;
-    pointer-events: none;
-}
-.contactos img{
-    object-fit: cover;
-    background-size: cover;
-    aspect-ratio: 16/9;
-    width: 100%;
-    height: 100%;
-    border-radius: 16px;
-    position: absolute;
-}
-.contactos-container{
-    background: #1C1C1C;
-    position: relative;
-    z-index: 11;
-    padding: var(--preenchimento);
-    display: flex;
-    top: 75%;
-    border-radius: 10px;
-    width: 80%;
-    align-self: center;
-    align-items: center;
-    flex-direction: column;
-    gap: var(--preencimento-do-btn);
-}
-.contactos-container h3{
-    margin-bottom: 1rem;
-    font-size: 1.4rem;
-    text-align: center;
-}
-.redes-socias{
-    display: flex;
-    gap: 5%;
-}
-.redes-socias button{
-    border-radius: var(--borda-de-btn);
-    cursor: pointer;
-    transition: var(--transicao);
-    padding: var(--preencimento-do-btn);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid var(--cor-do-cafe);
-    background: none;
-    color: var(--cor-do-cafe);
-    font-size: 2rem;
-}
-.redes-socias button:hover{
-    background: var(--cor-do-cafe);
-    color: #000;
-}
-.email a{
-    display: flex;
-    align-items: center;
-    gap: var(--preencimento-do-btn);
-    position: relative;
-    padding-bottom: 0.75rem;
-    color: #fff;
-    text-decoration: none;
-    font-size: 19px;
-    /* border: 1px solid #fff; */
-    overflow: hidden;
-}
-.email a::after{
-    background-color: #fff;
-    position: absolute;
-    bottom: 0;
-    width: 0;
-    left: 0;
-    height: 2px;
-    content: '';
-    transition: var(--transicao);
-}
-.email a:hover::after{
-    width: 100%;
-}
-.email a span{
-    animation: display 0.5s linear forwards;
-    transition: var(--transicao);
-    display: none;
-}
-.email:hover.email a span{
-    display: inline;
-}
-@keyframes display {
-    from{
-        transform: translate(-100%);
-        opacity: 0;
-    }
-    to{
-        opacity: 1;
-        transform: translate(0);
-    }
-}
-.email a i{
-    font-size: 2rem;
-}
-
 
 @media(max-width:1060px){
     .service{
@@ -492,18 +351,9 @@ header img{
         flex-direction: column;
         display: none;
     }
-    .localizacao{
-        flex-direction: column;
-    }
     .btn-area button{
         background: #000;
         color: #fff;
-    }
-    .local-img{
-        width: 100%;
-    }
-    .local-img img{
-        min-width: 100%;
     }
     nav ul li a{
         color: #000;
@@ -572,17 +422,15 @@ header img{
         flex-wrap: wrap;
     }
 }
-@media(max-width:760px){
-    .local-img img{
-        max-width: 340px;
+@media(max-width:333px){
+    .contactos-container h1{
+        font-size: 1.5rem;
     }
-    .redes-socias button i{
+    .contactos-container h3{
         font-size: 1rem;
     }
-    .localizacao{
-        width: 80%;
-    }
 }
+
 @property --angle{
     inherits: false;
     initial-value: 0deg;
