@@ -147,8 +147,14 @@ footer .footer-img img{
     flex-direction: column;
     gap: 17px;
 }
-.politica p{
+.politica a{
+    color: #000;
+    text-decoration: none;
+    transition: var(--transicao);
     text-align: center;
+}
+.politica a:hover{
+    background: #ccc;
 }
 .medias-sociais{
     position: relative;
